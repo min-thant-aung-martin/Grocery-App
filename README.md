@@ -1,11 +1,31 @@
-<div align="center">
+# Family Grocery List
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A simple, mobile-friendly grocery list web app for families. Add items with a
+quantity and category, note who added them, and check them off as you shop.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Add items with quantity, category, and your name
+- Categories: vegetables, fruit, meat & fish, dairy & eggs, rice & dry goods,
+  drinks, household, and more
+- Check off items as they are bought, with a live "still to buy" summary
+- Filter by all / still needed / bought, and clear bought items in one tap
+- Quantity controls (+ / −) on every item
+- The list is saved in the browser (`localStorage`), so it is still there
+  when you come back
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech
 
-</div>
+Plain HTML, CSS, and JavaScript — no frameworks, no build step.
+
+- `index.html` — page structure
+- `styles.css` — styling
+- `app.js` — list logic and browser storage
+
+## Run it
+
+Open `index.html` in any browser, or serve the folder:
+
+```bash
+npx serve .
+```
