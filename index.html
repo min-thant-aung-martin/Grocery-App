@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Grocery List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🛒 Family Grocery List</h1>
+      <p id="summary" class="summary"></p>
+    </header>
+
+    <form id="add-form" class="add-form">
+      <input
+        id="item-name"
+        type="text"
+        placeholder="Add an item… e.g. Rice"
+        autocomplete="off"
+        required
+      />
+      <input
+        id="item-qty"
+        type="number"
+        min="1"
+        value="1"
+        aria-label="Quantity"
+      />
+      <select id="item-category" aria-label="Category">
+        <option>Vegetables</option>
+        <option>Fruit</option>
+        <option>Meat &amp; Fish</option>
+        <option>Dairy &amp; Eggs</option>
+        <option>Rice &amp; Dry Goods</option>
+        <option>Drinks</option>
+        <option>Household</option>
+        <option>Other</option>
+      </select>
+      <input
+        id="item-added-by"
+        type="text"
+        placeholder="Your name"
+        autocomplete="off"
+      />
+      <button type="submit" class="add-btn">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filter items">
+        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="needed">Still needed</button>
+        <button type="button" class="filter-btn" data-filter="done">Bought</button>
+      </div>
+      <button type="button" id="clear-done" class="clear-btn">Clear bought</button>
+    </div>
+
+    <section id="list" class="list" aria-live="polite"></section>
+
+    <p id="empty" class="empty" hidden>
+      Nothing here yet. Add the first item above 👆
+    </p>
+
+    <footer class="app-footer">
+      Your list is saved in this browser, so it is still here when you come back.
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
